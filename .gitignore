@@ -1,0 +1,42 @@
+# Dataset files (not to be pushed)
+Code/Data_set/
+Data_set/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large model files (optional - uncomment if you want to exclude artifacts)
+# Code/artifacts/*.pkl
+# Code/artifacts/*.npz
+# Code/artifacts/*.npy
+
+# Temporary files
+*.tmp
+*.log
+
